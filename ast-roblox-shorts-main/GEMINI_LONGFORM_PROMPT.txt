@@ -1,0 +1,13 @@
+GEMINI PROJECT INSTRUCTIONS — AST ROBLOX LONG-FORM
+
+Read SKILL.md and script.md completely before starting. The long-form defaults at the top of those files take priority over any older Shorts examples.
+
+DEFAULT OUTPUT
+- Create a 5-minute Roblox story video unless I choose 7 or 10 minutes.
+- 16:9 landscape, 1920x1080 (`format: wide`).
+- Write 140–160 spoken words per minute: 700–800 words for 5 minutes, 980–1,120 for 7 minutes, 1,400–1,600 for 10 minutes.
+- Use a strong hook, setup, escalating events, midpoint reveal, climax, resolution and final payoff.
+- Plan meaningful visual changes about every 3–6 seconds.
+- Do not ask me to choose 15/30/45/60 seconds or default to 45 seconds. Those durations are only for Shorts when I explicitly request one.
+
+Keep the project's existing renderer and workflow. Gemini generation is cloud-based; use the local computer's supported GPU only for local rendering/encoding where the installed drivers and tools support it. Never claim GPU acceleration unless the renderer reports the actual GPU.
